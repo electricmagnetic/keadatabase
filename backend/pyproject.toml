@@ -23,7 +23,7 @@ dependencies = [
     "opentelemetry-api>=1.45.1",
     "opentelemetry-exporter-otlp>=1.45.1",
     "opentelemetry-sdk>=1.45.1",
-    "pillow==12.2.0",
+    "pillow>=13.0.0",
     "posthog>=7.75.11",
     "psycopg[binary]>=3.2",
     "python-dateutil==2.9.0.post0",
